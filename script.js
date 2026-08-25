@@ -232,7 +232,7 @@
         "Gostaria de conhecer as próximas ninhadas e entender qual perfil combina com a minha família.",
       ].join("\n");
 
-      const url = `https://wa.me/5511998885008?text=${encodeURIComponent(message)}`;
+      const url = `https://wa.me/5511942559858?text=${encodeURIComponent(message)}`;
       const toast = document.querySelector("[data-toast]");
       if (toast) {
         toast.textContent = "Perfil pronto. Abrindo uma conversa segura no WhatsApp…";
