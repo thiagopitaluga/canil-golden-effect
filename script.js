@@ -4,6 +4,16 @@
   const menuToggle = document.querySelector("[data-menu-toggle]");
   const mobileMenu = document.querySelector("[data-mobile-menu]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const heroVideo = document.querySelector(".hero__video");
+
+  if (heroVideo) {
+    if (reducedMotion) {
+      heroVideo.removeAttribute("autoplay");
+      heroVideo.pause();
+    } else {
+      heroVideo.play().catch(() => undefined);
+    }
+  }
 
   const updateScrollUI = () => {
     const scrollY = window.scrollY;
