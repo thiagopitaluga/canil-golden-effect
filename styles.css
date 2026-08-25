@@ -839,6 +839,15 @@ h2 {
   height: 23px;
 }
 
+.bone-mark {
+  display: block;
+  width: 28px;
+  height: 28px;
+  background: currentColor;
+  -webkit-mask: url("/assets/icon-bone.png") center / contain no-repeat;
+  mask: url("/assets/icon-bone.png") center / contain no-repeat;
+}
+
 .value-card > span {
   position: absolute;
   top: 39px;
@@ -2534,7 +2543,7 @@ h2 {
   body { padding-bottom: 74px; }
   .section { padding-block: 78px; }
   .brand-copy strong { font-size: 12px; }
-  .hero { min-height: max(760px, 100svh); align-items: flex-start; }
+  .hero { min-height: max(760px, 100svh); align-items: flex-start; background: #051008; }
   .hero__media {
     top: 0;
     right: 0;
@@ -2546,14 +2555,16 @@ h2 {
     background-size: cover;
     background-repeat: no-repeat;
     background-color: #0b160e;
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 64%, rgba(0, 0, 0, 0.96) 70%, rgba(0, 0, 0, 0.72) 80%, rgba(0, 0, 0, 0.28) 91%, transparent 100%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 64%, rgba(0, 0, 0, 0.96) 70%, rgba(0, 0, 0, 0.72) 80%, rgba(0, 0, 0, 0.28) 91%, transparent 100%);
     transform: scale(1.01);
   }
   .hero__veil {
     background:
-      linear-gradient(0deg, rgba(5, 13, 8, 1) 0%, rgba(5, 13, 8, 1) 43%, rgba(5, 13, 8, 0.94) 52%, rgba(5, 13, 8, 0.42) 69%, rgba(5, 13, 8, 0.08) 100%),
+      linear-gradient(0deg, rgba(5, 16, 8, 1) 0%, rgba(5, 16, 8, 1) 42%, rgba(5, 16, 8, 0.96) 51%, rgba(5, 16, 8, 0.68) 62%, rgba(5, 16, 8, 0.26) 75%, rgba(5, 16, 8, 0.07) 100%),
       linear-gradient(90deg, rgba(5, 13, 8, 0.34), transparent 82%);
   }
-  .hero__content { padding-top: clamp(276px, 48svh, 330px); padding-bottom: 96px; }
+  .hero__content { padding-top: clamp(236px, 41svh, 282px); padding-bottom: 96px; }
   .eyebrow, .kicker { margin-bottom: 17px; font-size: 8px; }
   .hero h1 { margin-bottom: 20px; font-size: clamp(3rem, 13.2vw, 4.2rem); line-height: 0.95; }
   .hero__lead { margin-bottom: 25px; font-size: 14px; line-height: 1.65; }
