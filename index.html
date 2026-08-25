@@ -66,6 +66,9 @@
       <symbol id="icon-dna" viewBox="0 0 24 24">
         <path d="M7 3c6 4 4 14 10 18M17 3C11 7 13 17 7 21M8 7h8M7 12h10M8 17h8" />
       </symbol>
+      <symbol id="icon-bone" viewBox="0 0 24 24">
+        <path d="m8.7 9.4 5.9 5.9M6.1 9.1a2.8 2.8 0 1 1-3.8-4 2.8 2.8 0 1 1 4-3.8 2.8 2.8 0 0 1 3.8 4l8.6 8.6a2.8 2.8 0 1 1 3.8 4 2.8 2.8 0 1 1-4 3.8 2.8 2.8 0 0 1-3.8-4L6.1 9.1Z" />
+      </symbol>
       <symbol id="icon-file" viewBox="0 0 24 24">
         <path d="M6 3h8l4 4v14H6V3Z" />
         <path d="M14 3v5h5M9 13h6M9 17h5" />
@@ -198,13 +201,12 @@
 
           <aside class="hero__proof reveal is-visible" aria-label="Reputação do canil">
             <div class="hero__proof-top">
-              <span class="google-g">G</span>
               <div class="stars" aria-label="5 estrelas">★★★★★</div>
               <strong>5,0</strong>
             </div>
-            <p>Mais de 100 avaliações públicas</p>
-            <a href="https://maps.google.com/?q=Canil+Effect+Golden,+Cotia+-+SP" target="_blank" rel="noopener">
-              Ver perfil no Google
+            <p>127 avaliações públicas no Google</p>
+            <a href="https://wa.me/5511998885008?text=Ol%C3%A1%21%20Vi%20as%20avalia%C3%A7%C3%B5es%20do%20Canil%20Effect%20Golden%20e%20quero%20conhecer%20as%20pr%C3%B3ximas%20ninhadas." target="_blank" rel="noopener">
+              Conversar com o canil
               <svg><use href="#icon-arrow"></use></svg>
             </a>
           </aside>
@@ -224,7 +226,7 @@
           </div>
           <div>
             <strong>5,0</strong>
-            <span>avaliação pública</span>
+            <span>avaliação no Google</span>
           </div>
           <div>
             <strong>CBKC</strong>
@@ -250,7 +252,7 @@
 
           <div class="value-grid">
             <article class="value-card reveal interactive-card">
-              <div class="value-card__icon"><svg><use href="#icon-dna"></use></svg></div>
+              <div class="value-card__icon"><svg><use href="#icon-bone"></use></svg></div>
               <span>01</span>
               <h3>Seleção criteriosa</h3>
               <p>Acasalamentos estudados a partir de pedigree, saúde, morfologia e temperamento — decisões responsáveis, não improviso.</p>
@@ -341,6 +343,7 @@
               <b>2009</b>
               <span>COTIA · SP</span>
             </div>
+            <div class="legacy__caption"><span></span> Linhagem, saúde e temperamento</div>
           </div>
 
           <div class="legacy__copy reveal">
@@ -379,7 +382,7 @@
         <div class="container">
           <div class="section-heading reveal">
             <span class="kicker">O começo de uma nova história</span>
-            <h2>O olhar que encontra o seu.<br />A conexão que <span class="gradient-text">fica.</span></h2>
+            <h2>A casa ganha novas pegadas.<br />O coração, um amor que <span class="gradient-text">fica.</span></h2>
           </div>
         </div>
 
@@ -484,29 +487,85 @@
         </div>
       </section>
 
-      <section class="proof-section section">
-        <div class="container proof-section__card reveal">
-          <div class="proof-section__score">
-            <span class="google-g">G</span>
-            <strong>5,0</strong>
-            <div class="stars" aria-label="5 estrelas">★★★★★</div>
-            <small>Mais de 100 avaliações públicas</small>
+      <section class="reviews-section section" aria-labelledby="reviews-title">
+        <div class="container">
+          <div class="reviews-heading reveal">
+            <div>
+              <span class="kicker">Experiências de quem já escolheu</span>
+              <h2 id="reviews-title">Histórias de famílias que<br />começaram com <span class="gradient-text">confiança.</span></h2>
+            </div>
+            <div class="reviews-rating" aria-label="Nota 5 de 5 em 127 avaliações no Google">
+              <strong>5,0</strong>
+              <div>
+                <span class="stars" aria-hidden="true">★★★★★</span>
+                <small>127 avaliações no Google</small>
+              </div>
+            </div>
           </div>
-          <div class="proof-section__copy">
-            <span class="kicker">Reputação construída no cuidado</span>
-            <h2>Quem pesquisa a fundo,<br />escolhe com <span class="gradient-text">mais confiança.</span></h2>
-            <p>Veja as avaliações, fotos e informações públicas do canil diretamente no Google antes de conversar com a nossa equipe.</p>
-            <a
-              class="button button--outline"
-              href="https://maps.google.com/?q=Canil+Effect+Golden,+Cotia+-+SP"
-              target="_blank"
-              rel="noopener"
-            >
-              Ver avaliações no Google
-              <svg><use href="#icon-arrow"></use></svg>
+
+          <div class="reviews-carousel reveal" data-reviews-carousel>
+            <div class="reviews-viewport" data-reviews-viewport>
+              <div class="reviews-track" data-reviews-track>
+                <article class="review-card">
+                  <div class="review-card__top"><span>FV</span><div><strong>Fernanda Veiga Bortolazo</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Estamos com o Spike praticamente há 2 meses e ele já é o mais novo amor da família. Lindo, forte, amoroso.”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>SB</span><div><strong>Suelen Barbosa</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Tive uma ótima experiência desde o primeiro contato. Eles são solícitos, cuidadosos e muito responsáveis.”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>MF</span><div><strong>Marcos Fabrizio</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Existem criadores de cães, e existem famílias que dedicam suas vidas a uma raça.”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>AC</span><div><strong>Adriana Cerqueira</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Conheci o canil em outra situação, mas foi a melhor escolha da minha vida.”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>PC</span><div><strong>Paula Cruz</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Super recomendo... comprei minha primeira cachorra com eles e só tenho a agradecer. Super atenciosos desde o primeiro contato.”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>SF</span><div><strong>Sandra Feitosa</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Estávamos pesquisando um canil sério, que tivesse Golden original, com chip, documentos tudo certinho, encontramos Effect Golden.”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>GG</span><div><strong>Gustavo Galvão</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Atendimento nota 10, cuidador zeloso, muito correto, cachorros lindos e muito bem cuidados!”</blockquote>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__top"><span>VG</span><div><strong>Vanessa Gordim</strong><small>Avaliação no Google</small></div></div>
+                  <div class="stars" aria-label="5 estrelas">★★★★★</div>
+                  <blockquote>“Pesquisei bastante e não poderia ter escolhido um lugar melhor para pegarmos o Guapo.”</blockquote>
+                </article>
+              </div>
+            </div>
+
+            <div class="reviews-footer">
+              <p>Trechos de avaliações públicas e reais do perfil do Canil Effect Golden no Google.</p>
+              <div class="reviews-controls" aria-label="Controles do carrossel">
+                <button type="button" aria-label="Avaliação anterior" data-review-prev><svg><use href="#icon-arrow"></use></svg></button>
+                <span><i data-review-progress></i></span>
+                <button type="button" aria-label="Próxima avaliação" data-review-next><svg><use href="#icon-arrow"></use></svg></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="reviews-cta reveal">
+            <p>Quer entender qual ninhada combina com a sua família?</p>
+            <a class="button button--whatsapp" href="https://wa.me/5511998885008?text=Ol%C3%A1%21%20Vi%20as%20avalia%C3%A7%C3%B5es%20das%20fam%C3%ADlias%20e%20quero%20conhecer%20as%20pr%C3%B3ximas%20ninhadas%20do%20Canil%20Effect%20Golden." target="_blank" rel="noopener">
+              <svg><use href="#icon-whatsapp"></use></svg>
+              Conversar com o canil
             </a>
           </div>
-          <div class="proof-section__quote" aria-hidden="true">“</div>
         </div>
       </section>
 
@@ -519,8 +578,8 @@
               Em cerca de 60 segundos, suas respostas são organizadas em uma mensagem pronta. Nada é armazenado neste site: você revisa e envia diretamente pelo seu WhatsApp.
             </p>
             <ul>
-              <li><svg><use href="#icon-clock"></use></svg><span><strong>Rápido</strong> — 4 perguntas objetivas</span></li>
-              <li><svg><use href="#icon-shield"></use></svg><span><strong>Privado</strong> — seus dados não ficam salvos</span></li>
+              <li><svg><use href="#icon-clock"></use></svg><span><strong>Rápido</strong> — 5 etapas objetivas</span></li>
+              <li><svg><use href="#icon-shield"></use></svg><span><strong>Privado</strong> — seus dados estão protegidos</span></li>
               <li><svg><use href="#icon-heart"></use></svg><span><strong>Personalizado</strong> — atendimento mais relevante</span></li>
             </ul>
           </div>
@@ -529,31 +588,40 @@
             <div class="quiz-card__top">
               <div>
                 <span>Seu perfil</span>
-                <strong data-step-label>Etapa 1 de 4</strong>
+                <strong data-step-label>Etapa 1 de 5</strong>
               </div>
               <div class="quiz-progress" aria-hidden="true"><span data-quiz-progress></span></div>
             </div>
 
             <form id="lead-quiz" novalidate>
               <fieldset class="quiz-step is-active" data-step="1">
-                <legend>Quando você imagina receber o seu Golden?</legend>
+                <legend>Quando você deseja receber o seu Golden Retriever?</legend>
                 <p>Isso nos ajuda a orientar sobre as próximas ninhadas.</p>
-                <label class="choice"><input type="radio" name="momento" value="Assim que houver um perfil compatível" required /><span>Assim que houver um perfil compatível</span></label>
+                <label class="choice"><input type="radio" name="momento" value="O quanto antes" required /><span>O quanto antes</span></label>
                 <label class="choice"><input type="radio" name="momento" value="Nos próximos 1 a 3 meses" /><span>Nos próximos 1 a 3 meses</span></label>
                 <label class="choice"><input type="radio" name="momento" value="Daqui a mais de 3 meses" /><span>Daqui a mais de 3 meses</span></label>
                 <label class="choice"><input type="radio" name="momento" value="Ainda estou pesquisando" /><span>Ainda estou pesquisando</span></label>
               </fieldset>
 
               <fieldset class="quiz-step" data-step="2">
-                <legend>Como é a família que vai recebê-lo?</legend>
-                <p>Escolha a opção que mais representa a sua casa hoje.</p>
-                <label class="choice"><input type="radio" name="familia" value="Família com crianças" required /><span>Família com crianças</span></label>
-                <label class="choice"><input type="radio" name="familia" value="Casal ou adulto sem crianças" /><span>Casal ou adulto sem crianças</span></label>
-                <label class="choice"><input type="radio" name="familia" value="Casa com outros animais" /><span>Casa com outros animais</span></label>
-                <label class="choice"><input type="radio" name="familia" value="Será o meu primeiro cão" /><span>Será o meu primeiro cão</span></label>
+                <legend>Quem vai compartilhar a rotina com o novo Golden?</legend>
+                <p>Escolha a composição que mais representa sua casa hoje.</p>
+                <label class="choice"><input type="radio" name="familia" value="Moro sozinho(a)" required /><span>Moro sozinho(a)</span></label>
+                <label class="choice"><input type="radio" name="familia" value="Casal sem filhos em casa" /><span>Casal sem filhos em casa</span></label>
+                <label class="choice"><input type="radio" name="familia" value="Família com crianças" /><span>Família com crianças</span></label>
+                <label class="choice"><input type="radio" name="familia" value="Família com adolescentes ou filhos adultos" /><span>Família com adolescentes ou filhos adultos</span></label>
               </fieldset>
 
               <fieldset class="quiz-step" data-step="3">
+                <legend>Como é a convivência com animais na sua casa hoje?</legend>
+                <p>Isso ajuda a orientar uma adaptação mais segura e tranquila.</p>
+                <label class="choice"><input type="radio" name="convivencia" value="Será meu primeiro cão" required /><span>Será meu primeiro cão</span></label>
+                <label class="choice"><input type="radio" name="convivencia" value="Já tive cães, mas hoje não tenho" /><span>Já tive cães, mas hoje não tenho</span></label>
+                <label class="choice"><input type="radio" name="convivencia" value="Já tenho um cão" /><span>Já tenho um cão</span></label>
+                <label class="choice"><input type="radio" name="convivencia" value="Convivo com mais de um animal" /><span>Convivo com mais de um animal</span></label>
+              </fieldset>
+
+              <fieldset class="quiz-step" data-step="4">
                 <legend>O que mais pesa na sua escolha?</legend>
                 <p>Não existe resposta certa — queremos entender sua prioridade.</p>
                 <label class="choice"><input type="radio" name="prioridade" value="Saúde e procedência" required /><span>Saúde e procedência</span></label>
@@ -562,7 +630,7 @@
                 <label class="choice"><input type="radio" name="prioridade" value="Quero equilíbrio em todos os pontos" /><span>Quero equilíbrio em todos os pontos</span></label>
               </fieldset>
 
-              <fieldset class="quiz-step" data-step="4">
+              <fieldset class="quiz-step" data-step="5">
                 <legend>Para finalizar, como podemos chamar você?</legend>
                 <p>Os dados serão usados apenas para montar sua mensagem no WhatsApp.</p>
                 <div class="field-grid">
@@ -657,7 +725,7 @@
         <div class="final-cta__overlay" aria-hidden="true"></div>
         <div class="container final-cta__content reveal">
           <span class="kicker">Talvez a próxima foto seja da sua família</span>
-          <h2>Um Golden muda a rotina.<br />O Golden certo muda a <span class="gradient-text">vida.</span></h2>
+          <h2>Leve para casa o amor que vai crescer junto com a <span class="gradient-text">sua família.</span></h2>
           <p>Converse com quem vive essa raça desde 2009 e descubra, com calma e segurança, se chegou o momento de começar essa história.</p>
           <a
             class="button button--primary button--lg"
@@ -690,7 +758,7 @@
           <a href="https://wa.me/5511998885008" target="_blank" rel="noopener"><svg><use href="#icon-whatsapp"></use></svg> (11) 99888-5008</a>
         </div>
         <div class="footer-social">
-          <span>Acompanhe a rotina</span>
+          <span>Siga-nos no Instagram</span>
           <a href="https://www.instagram.com/canil_effect_golden/" target="_blank" rel="noopener" aria-label="Instagram do Canil Effect Golden"><svg><use href="#icon-instagram"></use></svg></a>
         </div>
       </div>

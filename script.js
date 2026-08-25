@@ -211,6 +211,7 @@
         `📱 Meu WhatsApp: ${data.get("telefone")}`,
         `📅 Momento: ${data.get("momento")}`,
         `🏡 Perfil da família: ${data.get("familia")}`,
+        `🐾 Convivência com animais: ${data.get("convivencia")}`,
         `💛 Minha prioridade: ${data.get("prioridade")}`,
         "",
         "Gostaria de conhecer as próximas ninhadas e entender qual perfil combina com a minha família.",
@@ -227,6 +228,36 @@
     });
 
     renderStep();
+  }
+
+  const reviewsCarousel = document.querySelector("[data-reviews-carousel]");
+  if (reviewsCarousel) {
+    const viewport = reviewsCarousel.querySelector("[data-reviews-viewport]");
+    const cards = [...reviewsCarousel.querySelectorAll(".review-card")];
+    const previous = reviewsCarousel.querySelector("[data-review-prev]");
+    const next = reviewsCarousel.querySelector("[data-review-next]");
+    const progress = reviewsCarousel.querySelector("[data-review-progress]");
+
+    const updateReviewsProgress = () => {
+      if (!viewport || !progress) return;
+      const maxScroll = viewport.scrollWidth - viewport.clientWidth;
+      const ratio = maxScroll > 0 ? viewport.scrollLeft / maxScroll : 1;
+      progress.style.width = `${Math.max(12.5, ratio * 100)}%`;
+      previous?.toggleAttribute("disabled", viewport.scrollLeft < 4);
+      next?.toggleAttribute("disabled", viewport.scrollLeft >= maxScroll - 4);
+    };
+
+    const moveReviews = (direction) => {
+      if (!viewport || !cards.length) return;
+      const gap = Number.parseFloat(getComputedStyle(reviewsCarousel).getPropertyValue("--review-gap")) || 18;
+      viewport.scrollBy({ left: direction * (cards[0].offsetWidth + gap), behavior: reducedMotion ? "auto" : "smooth" });
+    };
+
+    previous?.addEventListener("click", () => moveReviews(-1));
+    next?.addEventListener("click", () => moveReviews(1));
+    viewport?.addEventListener("scroll", updateReviewsProgress, { passive: true });
+    window.addEventListener("resize", updateReviewsProgress, { passive: true });
+    updateReviewsProgress();
   }
 
   const year = document.querySelector("[data-year]");
