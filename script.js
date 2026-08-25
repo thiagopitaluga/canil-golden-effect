@@ -5,6 +5,7 @@
   const mobileMenu = document.querySelector("[data-mobile-menu]");
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   const heroVideo = document.querySelector(".hero__video");
+  const mobileWhatsApp = document.querySelector(".mobile-whatsapp");
 
   if (heroVideo) {
     if (reducedMotion) {
@@ -20,12 +21,16 @@
     const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
     const progress = maxScroll > 0 ? Math.min((scrollY / maxScroll) * 100, 100) : 0;
     header?.classList.toggle("is-scrolled", scrollY > 32);
+    mobileWhatsApp?.classList.toggle("is-visible", scrollY > 180);
     if (progressBar) progressBar.style.width = `${progress}%`;
 
     if (!reducedMotion) {
       const heroMedia = document.querySelector(".hero__media");
       if (heroMedia && scrollY < window.innerHeight * 1.2) {
-        heroMedia.style.transform = `scale(1.035) translate3d(0, ${scrollY * 0.055}px, 0)`;
+        const isCompact = window.innerWidth <= 600;
+        const scale = isCompact ? 1.01 : 1.035;
+        const offset = isCompact ? Math.min(scrollY * 0.02, 10) : scrollY * 0.055;
+        heroMedia.style.transform = `scale(${scale}) translate3d(0, ${offset}px, 0)`;
       }
     }
   };
